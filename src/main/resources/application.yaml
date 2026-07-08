@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:climalertdb
+    driverClassName: org.h2.Driver
+    username: sa
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: "mail"
+    password: "contrasenia"
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+weather:
+  api:
+    url: "http://api.weatherapi.com/v1/current.json"
+    key: "apikey"
+    location: "Jose Marmol, Buenos Aires"
